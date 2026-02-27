@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Portal | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>University Course Portal</h1>
+    <h2>Contact</h2>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="materials.html">Materials</a></li>
+        <li><a href="assignments.html">Assignments</a></li>
+        <li><a href="grades.html">Grades</a></li>
+        <li><a href="announcements.html">Announcements</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<main class="container">
+
+    <section>
+        <h2>Contact the Course Administration</h2>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Student Information</legend>
+                
+                <label for="name">Full Name</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">University Email</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="course">Course:</label><br>
+                <select name="course" id="course">
+                    <option value="cs101">CS101</option>
+                    <option value="web101">WEB201</option>
+                    <option value="da101">DA101</option>
+                </select>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Message</legend>
+
+                <label for="message">Your Message:</label><br>
+                <textarea name="message" id="message" rows="5" cols="40"></textarea>
+            </fieldset>
+            
+            <br>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+
+</main>
+
+<footer>
+    <p>&copy; 2025 University Course Portal</p>
+</footer>
+
+</body>
+</html>
